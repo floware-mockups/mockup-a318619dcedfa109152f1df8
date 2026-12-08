@@ -1,0 +1,273 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Organizza gli eventi della biblioteca, consulta le iscrizioni e monitora i posti disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "eventi-in-programma",
+      "title": "Eventi in programma",
+      "description": "Calendario degli incontri e disponibilità dei posti.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni totali",
+          "value": "96"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        }
+      ],
+      "columns": [
+        "Evento",
+        "Data",
+        "Ora",
+        "Luogo",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Letture tra le nubi",
+          "18/06/2026",
+          "17:00",
+          "Sala Lumo",
+          "12"
+        ],
+        [
+          "Storie in viaggio",
+          "19/06/2026",
+          "18:30",
+          "Spazio Vela",
+          "8"
+        ],
+        [
+          "Laboratorio di carta",
+          "20/06/2026",
+          "10:00",
+          "Sala Lumo",
+          "5"
+        ],
+        [
+          "Pagine sonore",
+          "21/06/2026",
+          "16:00",
+          "Spazio Nubi",
+          "14"
+        ],
+        [
+          "Incontro con le stelle",
+          "22/06/2026",
+          "17:30",
+          "Sala Vela",
+          "3"
+        ],
+        [
+          "Segnalibri dipinti",
+          "23/06/2026",
+          "15:00",
+          "Spazio Nubi",
+          "0"
+        ],
+        [
+          "Racconti al tramonto",
+          "24/06/2026",
+          "18:00",
+          "Sala Lumo",
+          "6"
+        ],
+        [
+          "Piccoli esploratori",
+          "25/06/2026",
+          "10:30",
+          "Sala Vela",
+          "9"
+        ]
+      ],
+      "form": [
+        "Evento",
+        "Data",
+        "Ora",
+        "Luogo",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni",
+      "title": "Iscrizioni",
+      "description": "Consulta le adesioni registrate per gli eventi in programma.",
+      "metrics": [
+        {
+          "label": "Iscrizioni registrate",
+          "value": "12"
+        },
+        {
+          "label": "Confermate",
+          "value": "10"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Partecipante",
+        "Evento",
+        "Data",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Mira Lumo",
+          "Letture tra le nubi",
+          "18/06/2026",
+          "Confermata"
+        ],
+        [
+          "Timo Vela",
+          "Letture tra le nubi",
+          "18/06/2026",
+          "Confermata"
+        ],
+        [
+          "Nala Nubi",
+          "Storie in viaggio",
+          "19/06/2026",
+          "In attesa"
+        ],
+        [
+          "Rivo Lumo",
+          "Laboratorio di carta",
+          "20/06/2026",
+          "Confermata"
+        ],
+        [
+          "Sena Vela",
+          "Pagine sonore",
+          "21/06/2026",
+          "Confermata"
+        ],
+        [
+          "Omi Nubi",
+          "Incontro con le stelle",
+          "22/06/2026",
+          "Confermata"
+        ],
+        [
+          "Lira Lumo",
+          "Segnalibri dipinti",
+          "23/06/2026",
+          "Confermata"
+        ],
+        [
+          "Pavo Vela",
+          "Racconti al tramonto",
+          "24/06/2026",
+          "In attesa"
+        ],
+        [
+          "Eli Nubi",
+          "Piccoli esploratori",
+          "25/06/2026",
+          "Confermata"
+        ],
+        [
+          "Tavi Lumo",
+          "Storie in viaggio",
+          "19/06/2026",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Partecipante",
+        "Evento",
+        "Data",
+        "Stato"
+      ]
+    },
+    {
+      "id": "spazi-biblioteca",
+      "title": "Spazi della biblioteca",
+      "description": "Sale disponibili e capienza per gli appuntamenti culturali.",
+      "metrics": [
+        {
+          "label": "Spazi attivi",
+          "value": "3"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "84"
+        },
+        {
+          "label": "Eventi assegnati",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Luogo",
+        "Capienza",
+        "Eventi assegnati",
+        "Prossima disponibilità"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "32",
+          "3",
+          "26/06/2026"
+        ],
+        [
+          "Spazio Vela",
+          "24",
+          "2",
+          "27/06/2026"
+        ],
+        [
+          "Spazio Nubi",
+          "28",
+          "3",
+          "26/06/2026"
+        ],
+        [
+          "Sala Lumo",
+          "32",
+          "3",
+          "28/06/2026"
+        ],
+        [
+          "Spazio Vela",
+          "24",
+          "2",
+          "29/06/2026"
+        ],
+        [
+          "Spazio Nubi",
+          "28",
+          "3",
+          "30/06/2026"
+        ],
+        [
+          "Sala Lumo",
+          "32",
+          "3",
+          "01/07/2026"
+        ],
+        [
+          "Spazio Vela",
+          "24",
+          "2",
+          "02/07/2026"
+        ]
+      ],
+      "form": [
+        "Luogo",
+        "Capienza",
+        "Eventi assegnati",
+        "Prossima disponibilità"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
